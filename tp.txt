@@ -1,0 +1,117 @@
+         Specialized Platform Development- 2
+                                        TP – 1 – NUXT 3
+
+
+Le squelette de l’application est accessible sur : https://github.com/abentajer/nuxt-tp-1
+Créez un nouveau projet NUXT :
+
+
+
+
+                           Ou bien : npm create nuxt <project-name>
+Par la suite supprimer le fichier App.vue.
+Installez le module Tailwinds css, avec npm, suivez les étapes sur :
+https://tailwindcss.nuxtjs.org/getting-started/installation et sur
+https://tailwindcss.nuxtjs.org/getting-started/installation#tailwind-files
+Créez le dossier assets puis un sous-dossier css et au sein de ce dernier créer le fichier
+tailwind.css, et y mettez le code du même fichier que vous avez récupéré depuis le repo github
+         N’oubliez pas d’enregistrer le module (tailwind) dans votre fichier nuxt.config.js
+
+
+Créez le dossier pages dans la racine de votre application
+Tips : Le dossier pages est un composant essentiel de NUXT, car il permet de créer
+automatiquement le système de routage de l’application. Chaque fichier et sous-dossier à
+l’intérieur de pages devient une route unique, générant ainsi une URL correspondante. Ce
+fonctionnement simplifie la configuration du routage et permet de créer rapidement des routes
+de manière conventionnelle et sans avoir à configurer chaque route manuellement.
+pages/
+├── index.vue --> /
+├── about.vue --> /about
+├── products/
+│ ├── index.vue --> /products
+│ ├── [id].vue --> /products/:id (route dynamique pour chaque produit)
+
+
+
+ENSAS - GIIA | DBJS
+Créez les pages index.vue et about.vue puis ajoutez du code pour populer vos pages.
+
+Créez le dossier layouts, dans la racine de votre application
+
+Tips : Le dossier layouts contient des fichiers de mise en page utilisés pour structurer
+l’apparence de l’application. Ces layouts sont utilisés comme modèles réutilisables, permettant
+d’encadrer les pages de l’application avec des éléments communs comme des en-têtes, des pieds
+de page, ou des barres de navigation. Cela permet d’éviter la répétition de code et d’assurer une
+cohérence visuelle sur l’ensemble de l’application.
+
+Créer le layout default.vue qui sera appliqué aux pages index.vue et about.vue. (Vous pouvez
+vous baser sur le fichier default.vue pour créer le vôtre), puis créer le layout Product.vue qui
+sera utilisé ultérieurement pour les pages au sein du dossier pages/products/.
+
+
+Dans votre dossier pages, créez un sous-dossier products et au sein du dernier ajouter deux
+pages : index.vue et [id].vue
+
+
+Créez le dossier components/ au sein de ce dossier on aura deux composants :
+   ▪   ProductCard.vue : Ce composant va servir dans la page index.vue dans pages/products/
+       afin d’afficher la liste des produits de notre store.
+
+
+
+
+ENSAS - GIIA | DBJS
+   ▪   ProductDetails.vue : Ce composant est appelé dans la page [id].vue, une fois que vous
+       cliquez sur un produit (View details) dans pages/products/index.vue, pour afficher les
+       détails du produit
+
+
+
+
+Une fois votre application terminé déployé-la sur https://www.netlify.com/
+
+
+
+
+ENSAS - GIIA | DBJS
+Pour cela rendez-vous sur https://www.netlify.com/ puis créez un compte, si vous ne l’avez pas
+encore, si non authentifiez-vous.
+
+Votre application doit se trouvez sur github, si ce n’est pas le cas suivez les étapes suivantes :
+
+   ▪   Créez un nouveau répo sur github (Peu importe que ce soit privé ou public)
+   ▪   Au niveau de votre application, si vous n’avez pas initié git lors de la création de votre
+       application tapez : git init
+   ▪   Puis git commit -m ‘’Message du commit’’
+   ▪   Maintenant sur github, cherchez le lien vers votre repo que vous venez de créer
+
+
+
+
+   ▪   Dans le terminal de votre application tapez la commande : git remote add origin
+       https://github.com/your_repo
+   ▪   Finalement git push -u origin main
+Une fois votre projet sur github rendez-vous sur netlify.com, puis import from Git
+
+
+
+
+ENSAS - GIIA | DBJS
+Puis choisissez le fournisseur git (dans notre cas c’est github),
+
+
+
+
+Configurez les autorisation, puis choisissez le repo contenant votre application
+
+
+
+
+ENSAS - GIIA | DBJS
+Configurez votre site puis cliquez sur deploy
+
+
+
+
+ENSAS - GIIA | DBJS
+
